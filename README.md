@@ -10,7 +10,7 @@ Sou **Nilberth Souza**, engenheiro eletricista e empreendedor em Minas Gerais. E
 
 | Problema | Como ataco | Projeto |
 |---|---|---|
-| Onde está a falta num alimentador de distribuição? | Reatância aparente e Takagi, simulados em OpenDSS sobre um alimentador real (BDGD/ANEEL) | [TCC2_2026](https://github.com/nilberthsouza/TCC2_2026) |
+| Onde está a falta num alimentador de distribuição? | Reatância aparente e Takagi, simulados em OpenDSS sobre um alimentador real (BDGD/ANEEL) | [distribution-fault-location-opendss](https://github.com/nilberthsouza/distribution-fault-location-opendss) |
 | Como treinar manobras em subestação sem risco? | Simulador com intertravamentos, defeitos, alarmes e SOE | [SCADA-SIMULATOR](https://github.com/nilberthsouza/SCADA-SIMULATOR) |
 | Como projetar redes de distribuição mais rápido? | Software sobre mapa de satélite, com exportação em PDF e DXF | [NH CAD](https://github.com/nilberthsouza/NHCAD) |
 | Onde instalar PMUs para observar a rede? | Meta-heurística Symbiotic Organisms Search em sistemas IEEE | [pmu-placement-sos](https://github.com/nilberthsouza/pmu-placement-sos) |
@@ -57,7 +57,7 @@ Projeto de redes de distribuição direto sobre o mapa, para Windows, com teste 
 - [Ferramentas de aviação](https://nilberthsouza.github.io/aviation-web-tools/): aplicações para estudo e simulação
 
 ## Estudos
-[Sistemas de potência](https://github.com/nilberthsouza/power-systems-studies) · [Processamento de sinais](https://github.com/nilberthsouza/signal-processing-labs) · [Ciência de dados](https://github.com/nilberthsouza/data-science-studies)
+[Modelos de alimentadores](https://github.com/nilberthsouza/distribution-feeder-models) · [Sistemas de potência](https://github.com/nilberthsouza/power-systems-studies) · [Processamento de sinais](https://github.com/nilberthsouza/signal-processing-labs) · [Ciência de dados](https://github.com/nilberthsouza/data-science-studies)
 
 ---
 

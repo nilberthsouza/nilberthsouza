@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Nilberth Souza: engenharia elétrica e software">
+  <rect width="1200" height="300" rx="16" fill="#0d1b2a"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="128" font-size="58" font-weight="700" fill="#ffffff">Nilberth Souza</text>
+    <text x="66" y="177" font-size="25" fill="#ffc43d">Engenharia Elétrica + Software</text>
+    <text x="66" y="220" font-size="19" fill="#a9bcd0">Sistemas de potência · Distribuição · Otimização</text>
+  </g>
+  <!-- diagrama unifilar -->
+  <g stroke="#ffc43d" stroke-width="3" fill="none">
+    <path d="M720 70 H1130"/>
+    <path d="M780 70 V112 M780 140 V172 M925 70 V112 M925 140 V172 M1070 70 V112 M1070 140 V230"/>
+    <circle cx="780" cy="190" r="18"/><circle cx="780" cy="212" r="18"/>
+    <circle cx="925" cy="190" r="18"/><circle cx="925" cy="212" r="18"/>
+    <path d="M780 230 V256 M925 230 V256"/>
+  </g>
+  <g fill="#ffc43d">
+    <rect x="766" y="112" width="28" height="28"/>
+    <rect x="911" y="112" width="28" height="28"/>
+    <rect x="1056" y="112" width="28" height="28"/>
+    <path d="M1056 228 H1084 L1070 256 Z"/>
+    <path d="M766 256 H794 M911 256 H939"/>
+  </g>
+</svg>

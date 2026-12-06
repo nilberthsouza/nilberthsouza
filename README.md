@@ -50,6 +50,18 @@ Projeto de redes de distribuição direto sobre o mapa, para Windows, com teste 
 
 <img src="https://raw.githubusercontent.com/nilberthsouza/NHCAD/main/img/01_tela_principal_satelite.jpg" alt="Tela principal do NH CAD sobre imagem de satélite" width="720">
 
+### Tensor Academy
+Exercícios curtos e interativos para aprender álgebra tensorial e geometria diferencial, direto no navegador, de graça e sem conta.
+[Abrir](https://nilberthsouza.github.io/AprendaCalculoTensorial/) · [Código](https://github.com/nilberthsouza/AprendaCalculoTensorial)
+
+<img src="https://raw.githubusercontent.com/nilberthsouza/AprendaCalculoTensorial/main/docs/img/mapa.png" alt="Mapa de aprendizagem do Tensor Academy" width="720">
+
+<p>
+  <img src="https://raw.githubusercontent.com/nilberthsouza/AprendaCalculoTensorial/main/docs/img/exercicio.png" alt="Exercício sobre a matriz forward, no celular" width="236">
+  <img src="https://raw.githubusercontent.com/nilberthsouza/AprendaCalculoTensorial/main/docs/img/coordenadas.png" alt="Bases cartesiana e polar num mesmo ponto" width="236">
+  <img src="https://raw.githubusercontent.com/nilberthsouza/AprendaCalculoTensorial/main/docs/img/jacobiano.png" alt="Grade polar e determinante do jacobiano" width="236">
+</p>
+
 ### Também no ar
 - [PhoPoCopy](https://nilberthsouza.github.io/PhoPoPy/): câmera web com pose de referência sobreposta e temporizador
 - [PokerAcademy](https://nilberthsouza.github.io/): treinador interativo de pôquer para iniciantes

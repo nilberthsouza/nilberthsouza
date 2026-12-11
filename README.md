@@ -62,6 +62,12 @@ Exercícios curtos e interativos para aprender álgebra tensorial e geometria di
   <img src="https://raw.githubusercontent.com/nilberthsouza/AprendaCalculoTensorial/main/docs/img/jacobiano.png" alt="Grade polar e determinante do jacobiano" width="236">
 </p>
 
+### Rede de João Monlevade
+Mapa interativo dos alimentadores de média tensão de João Monlevade (CEMIG-D, BDGD 2025), com 5.092 chaves. Clique numa chave para manobrar e veja os trechos que ficam sem alimentação.
+[Abrir](https://nilberthsouza.github.io/jm_rede/)
+
+<img src="assets/jm_rede.png" alt="Mapa interativo dos alimentadores de João Monlevade" width="720">
+
 ### Também no ar
 - [PhoPoCopy](https://nilberthsouza.github.io/PhoPoPy/): câmera web com pose de referência sobreposta e temporizador
 - [PokerAcademy](https://nilberthsouza.github.io/): treinador interativo de pôquer para iniciantes
